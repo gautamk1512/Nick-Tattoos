@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nick tattoo studio</title>
+    <link href="./output.css" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/cf62477112.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header id="banner-section">
+      <nav class="p-5 lg:px-20 flex justify-between items-center bg-[#000000] text-white">
+        <!-- <img src="" alt=""> -->
+        <div>
+          <h1>NTS</h1>
+        </div>
+        <div>
+          <ul class="hidden lg:flex justify-between items-center gap-12">
+            <li><a href="#" class="hover:text-[#D8AC84]">HOME</a></li>
+            <li><a href="#about-section" class="hover:text-[#D8AC84]">ABOUT</a></li>
+            <li><a href="#" class="hover:text-[#D8AC84]">TEAM</a></li>
+            <li><a href="#" class="hover:text-[#D8AC84]">SERVICES</a></li>
+            <li><a href="#" class="hover:text-[#D8AC84]">GALLARY</a></li>
+            <li><a href="#" class="hover:text-[#D8AC84]">CONTACT</a></li>
+          </ul>
+        </div>
+        <div class="flex justify-end items-center gap-6 hidden lg:block">
+          <i class="fa-brands fa-square-facebook hover:text-[#D8AC84] text-xl"></i>
+          <i class="fa-brands fa-twitter hover:text-[#D8AC84] text-xl"></i>
+          <i class="fa-brands fa-instagram hover:text-[#D8AC84] text-xl"></i>
+        </div>
+        <button class="lg:hidden" onclick="handleMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div id="nav-dailog" class="p-3 md:p-2 hidden fixed z-10 md:hidden bg-black inset-0">
+          <div class="flex justify-between items-center">
+            <h1 class="">NTS</h1>
+            <button class="" onclick="handleMenu()">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <div class="p-3">
+            <ul class="flex flex-col md:flex gap-3 my-5">
+              <li><a href="#" class="hover:text-[#D8AC84]">HOME</a></li>
+              <li><a href="#" class="hover:text-[#D8AC84]">ABOUT</a></li>
+              <li><a href="#" class="hover:text-[#D8AC84]">TEAM</a></li>
+              <li><a href="#" class="hover:text-[#D8AC84]">SERVICES</a></li>
+              <li><a href="#" class="hover:text-[#D8AC84]">GALLARY</a></li>
+              <li><a href="#" class="hover:text-[#D8AC84]">CONTACT</a></li>
+            </ul>
+            <div class="flex items-center gap-3 md:block">
+              <i class="fa-brands fa-square-facebook hover:text-[#D8AC84] text-xl"></i>
+              <i class="fa-brands fa-twitter hover:text-[#D8AC84] text-xl"></i>
+              <i class="fa-brands fa-instagram hover:text-[#D8AC84] text-xl"></i>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero-section -->
+      <section id="hero-section">
+        <div class="w-full xl:min-h-screen p-5 xl:p-20 bg-[url('./Assets/Videos/final-banner.gif')] bg-cover bg-center relative bg-no-repeat bg-fixed">
+          <div class="p-2 flex flex-col xl:mt-20 gap-6">
+            <p class="text-[#D8AC84] uppercase">nick's tattoo : Custom  & Professional Tattoos Artist</p>
+            <h1 class="mt-2 text-[#fff] text-4xl sm:text-6xl uppercase">Each tattoo<br />tells a story</h1>
+            <p class="mt-10 text-[#ccc] uppercase leading-snug">Step into a world where art meets style – <br />with tattoos that speak to your soul</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- about section -->
+      <section id="about-section">
+        <div class="w-full min-h-screen p-5 xl:p-50 xl:flex flex-col justify-between gap-20 bg-black text-white relative">
+          <h2 class="hidden xl:block text-[10rem] text-[#333333] font-bold italic absolute top-15 left-20">about</h2>
+          <div class="lg:flex justify-between items-center">
+            <div class="basis-150">
+              <p class="text-1xl xl:text-3xl text-[#D8AC84] italic">about us</p>
+              <h3 class="text-1xl xl:text-5xl font-bold mt-3">ultimate experiences with story, emotion and purpose</h3>
+            </div>
+            <div class="my-5 basis-120">
+              <video autoplay muted loop playsinline class="w-full h-full object-cover hidden xl:block rounded-xl">
+                <source src="./Assets/Videos/tatto-video3.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="block xl:flex items-center justify-between gap-12">
+            <img src="./Assets/Images/tattoo16.jpg" alt="" class="w-screen xl:w-120 rounded-xl transition-transform duration-500 ease-in-out hover:scale-110"/>
+            <div>
+              <p class="text-[#ccc] xl:text-1xl mt-5 text-justify">
+                we specialize in custom tattoos by appointment only. This
+                approach ensures a personal, focused, and hygienic experience.
+                Whether it’s your first tattoo or your fiftieth, you’re in good
+                hands. Book your session today and let’s create your vision
+                together.
+              </p>
+              <h2 class="my-5 xl:my-15 text-justify xl:text-1xl italic">“ Our mission is to produce the highest quality work for every clients, on every project with full of energy we have ”</h2>
+              <h3 class="text-1xl xl:text-2xl">Nitin Rajput</h3>
+              <p class="text-[#ccc]">The Tattoo Artists</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- services-secction -->
+      <secion id="services-section">
+        <div class="services w-full min-h-screen bg-[linear-gradient(to_bottom,rgba(0,0,0,0.8),rgba(0,0,0,0.3)),url('./Assets/Images/main-banner.jpg')] bg-cover bg-center bg-no-repeat bg-fixed text-white p-5 xl:p-50 xl:pt-0">
+          <div class="pt-5 xl:pt-20">
+            <p class="uppercase text-[#D8AC84] text-1xl xl:text-3xl mb-3">What we do</p>
+            <h2 class="uppercase text-1xl xl:text-5xl my-5">Services - Ink & Art That Speak Your Soul</h2>
+          </div>
+          <div class="xl:flex justify-start items-center gap-20">
+            <div class="service-2 basis-120 mt-10 xl:mt-20 xl:flex items-start gap-10">
+              <div class="xl:flex items-start gap-6">
+                <h2 class="hidden xl:block text-6xl text-[#D8AC84] font-bold">01</h2>
+                <div>
+                  <h3 class="text-1xl xl:text-4xl uppercase font-semibold mt-5 xl:mt-0">Tattoo Mastery</h3>
+                  <p class="my-5 text-[#ccc] leading-7 text-justify">
+                    We work with high-quality inks and sterilized equipment in a
+                    clean, safe environment. Each session is tailored to meet
+                    your expectations and comfort, guided by an artist who
+                    values quality over quantity and strives for excellence in
+                    every design.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="w-[2px] h-50 bg-[#D8AC84] mt-25 hidden xl:block"></div>
+            <div class="service-2 mt-10 xl:mt-20 xl:flex items-start gap-10">
+               <ul class="xl:ms-2 leading-7">
+                    <li class="text-1xl xl:text-2xl xl:mb-3"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Custom Tattoos</li>
+                    <li class="text-1xl xl:text-2xl xl:mb-3"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Black & Gray</li>
+                    <li class="text-1xl xl:text-2xl xl:mb-3"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Color Tattoos</li>
+                    <li class="text-1xl xl:text-2xl xl:mb-3"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Portraits</li>
+                    <li class="text-1xl xl:text-2xl xl:mb-3"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Cover-Ups</li>
+                </ul>
+            </div>
+          </div>
+        </div>
+      </secion>
+
+      <!--  How's it's work -->
+      <section id="how-its-work" class="">
+        <div id="work-container" class="w-full min-h-screen bg-black text-white p-5 xl:p-50 xl:pt-0">
+          <div class="xl:flex justify-between items-center gap-20 pt-5 xl:pt-25">
+            <div>
+              <p class="text-[#D8AC84] text-1xl xl:text-3xl uppercase">our process</p>
+              <h2 class="text-1xl xl:text-5xl uppercase my-5">How it <span class="text-[#D8AC84]">works</span></h2>
+              <video autoplay muted loop playsinline class="w-[100%] xl:h-100 object-cover rounded-md mt-10 rounded-xl">
+                <source src="./Assets/Videos/how-it-work.mp4" type="video/mp4"/>
+              </video>
+            </div>
+            <div class="mt-10 xl:mt-25">
+              <div>
+                <h4 class="text-1xl xl:text-2xl uppercase mt-5 xl:mt-0"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Consultation</h4>
+                <p class="mt-3 text-[#ccc] xl:ms-10 leading-7">
+                  Call us on given number or send us a message with your tattoo
+                  idea, preferred size, style, and placement.
+                </p>
+              </div>
+              <div class="my-5">
+                <h4 class="text-1xl xl:text-2xl"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> APPOINTMENT</h4>
+                <p class="mt-3 text-[#ccc] xl:ms-10 leading-7">
+                  You’ll get a confirmed appointment date. On the day, arrive
+                  well-rested and ready for your session.
+                </p>
+              </div>
+              <div>
+                <h4 class="text-1xl xl:text-2xl uppercase"><i class="fa-solid fa-arrow-right text-[#D8AC84]"></i> Aftercare</h4>
+                <p class="mt-3 text-[#ccc] xl:ms-10 leading-7">
+                  We’ll guide you on how to care for your tattoo to ensure it
+                  heals well and lasts long.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="w-full xl:min-h-screen bg-black relative">
+          <div class="p-5 xl:px-50  mb-10">
+            <p class="uppercase text-[#D8AC84] text-1xl xl:text-3xl font-semibold">latest works</p>
+            <h2 class="uppercase text-1xl xl:text-5xl my-5 text-white">take a look around my work</h2>
+          </div>
+          <h2 class="hidden xl:block text-[10rem] text-[#333333] font-bold italic absolute top-30 right-30">work</h2>
+          <div class="columns-1 sm:columns-2 lg:gap-5 lg:columns-3 xl:columns-4 mt-50">
+            <img src="./Assets/Images/tattoo24.jpg" alt="" class="grayscale xl:rounded-xl">
+            <img src="./Assets/Images/tattoo1.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo2.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo25.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo6.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo14.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo15.jpg" alt="" class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+            <img src="./Assets/Images/tattoo5.jpg" alt=""  class="grayscale xl:rounded-sm mt-3 xl:mt-6">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w-full xl:min-h-auto bg-black text-white">
+        <div class="p-5 xl:p-30 xl:flex justify-between items-center"> 
+          <div class="flex flex-col justify-between items-start gap-5 xl:gap-10">
+            <h3 class="text-2xl xl:text-5xl">CONTACT</h3>
+            <p class="xl:text-2xl text-[#ccc]">Vadodara, Gujarat pin-391440</p>
+            <h3><a href="tel:+918320531282" class="xl:text-2xl text-[#ccc]">+91-8320531282</a></h3>
+            <span><a href="mailto:ra7573769@gmail.com" class="border-b border-[#D8AC84] inline-block pb-1 xl:text-2xl text-[#ccc]">ra7573769@gmail.com</a></span>
+            <div class="flex items-center gap-10 hidden xl:block">
+              <i class="fa-brands fa-square-facebook hover:text-[#D8AC84] text-xl"></i>
+              <i class="fa-brands fa-twitter hover:text-[#D8AC84] text-xl"></i>
+              <i class="fa-brands fa-instagram hover:text-[#D8AC84] text-xl"></i>
+            </div>
+          </div>
+          <div>
+            <h2 class="text-2xl xl:text-5xl uppercase mt-10 xl:mt-0">
+              book your<br>appointment today
+            </h2>
+          </div>
+        </div>
+        <div class="border-t border-[#ccc]">
+          <p class="p-3 text-center">&copy; Nick Tattoos. All Rights Reserved.</p>
+        </div>
+
+
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
